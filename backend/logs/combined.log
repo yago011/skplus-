@@ -1,0 +1,33 @@
+[2026-03-27 02:23:18] ERROR SQLITE_ERROR: no such table: users — POST /api/auth/login
+[2026-03-27 02:23:46] ERROR SQLITE_ERROR: no such table: users — POST /api/auth/login
+[2026-03-27 02:25:16] ERROR Email ou senha inválidos — POST /api/auth/login
+[2026-03-27 02:42:54] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 02:48:23] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 02:53:15] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 02:55:36] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 02:57:05] ERROR Origin bloqueada pelo CORS: chrome-extension://oleklfppkpchagbmmhihjidcgcdcbgbk — POST /api/auth/extensao
+[2026-03-27 02:57:23] ERROR Origin bloqueada pelo CORS: chrome-extension://oleklfppkpchagbmmhihjidcgcdcbgbk — POST /api/auth/extensao
+[2026-03-27 02:58:27] ERROR Origin bloqueada pelo CORS: chrome-extension://oleklfppkpchagbmmhihjidcgcdcbgbk — POST /api/auth/extensao
+[2026-03-27 02:59:26] ERROR Chave de acesso inválida — POST /api/auth/extensao
+[2026-03-27 02:59:58] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 09:01:21] ERROR Chave de acesso inválida — POST /api/auth/extensao
+[2026-03-27 09:02:47] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 16:40:17] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 16:56:04] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 17:06:37] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 17:13:14] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 17:15:25] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 17:15:52] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-27 17:29:18] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 00:51:43] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 00:53:50] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 00:54:05] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 09:38:11] ERROR Chave de acesso inválida — POST /api/auth/extensao
+[2026-03-30 09:38:24] ERROR Chave de acesso inválida — POST /api/auth/extensao
+[2026-03-30 09:39:08] ERROR Chave de acesso inválida — POST /api/auth/extensao
+[2026-03-30 12:25:43] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 12:26:01] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 18:52:57] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 18:53:14] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-03-30 18:53:32] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000
+[2026-06-28 13:33:00] INFO [API] SK+ PRO SaaS rodando em http://localhost:3000

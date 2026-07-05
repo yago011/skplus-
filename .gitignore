@@ -1,13 +1,8 @@
-node_modules/
-data/
-*.db
-logs/
-*.log
+*.zip
+*.txt
 .env
--e 
-# Environment files
-*.env
-*.env.*
-# FIX 14 — Remover .gitconfig do tracking git
-.gitconfig
-*.gitconfig
+node_modules/
+dist/
+build/
+__pycache__/
+.vscode/
