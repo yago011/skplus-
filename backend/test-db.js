@@ -11,7 +11,7 @@ async function main() {
     console.log('Tabelas criadas:', tables.map(t => t.name).join(', '));
 
     // Verify admin was created
-    const admin = await db.get("SELECT id, nome, email, role FROM users WHERE id = 'admin-001'");
+    const admin = await db.get("SELECT id, nome, email, role FROM users WHERE role = 'admin' LIMIT 1");
     if (admin) {
       console.log(`Banco OK! Admin criado com email: ${admin.email}`);
       console.log(`  Nome: ${admin.nome}, Role: ${admin.role}`);

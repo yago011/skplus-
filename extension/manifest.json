@@ -12,7 +12,8 @@
   "host_permissions": [
     "https://br.skokka.com/*",
     "https://*.skokka.com/*",
-    "https://skplusvf-production.up.railway.app/*"
+    "https://api.vuxlab.com/*",
+    "http://localhost:3000/*"
   ],
   "background": {
     "service_worker": "background.js"
